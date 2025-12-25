@@ -1,0 +1,7 @@
+{
+  "name": "UrbanNest UK",
+  "description": "A premium UK real estate platform featuring property listings, advanced filtering, and a modern British aesthetic.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
